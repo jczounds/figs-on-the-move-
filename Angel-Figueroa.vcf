@@ -8,18 +8,19 @@ item11.TEL;TYPE=CELL,VOICE,PREF:+17034362611
 item11.X-ABLabel:Fig Homes mobile
 item1.TEL;TYPE=CELL,VOICE:+17032614506
 item1.X-ABLabel:Ancla PM mobile
-EMAIL;TYPE=INTERNET,WORK,PREF:Angel@FigsHomes.com
+item12.EMAIL;TYPE=INTERNET,WORK,PREF:Angel@FigsHomes.com
+item12.X-ABLabel:Fig Homes email
 item2.EMAIL;TYPE=INTERNET,WORK:Info@anclaproperty.com
-item2.X-ABLabel:Ancla
+item2.X-ABLabel:Ancla PM email
 ADR;TYPE=WORK:;;8521 Leesburg Pike Suite 300;Tysons Corner;VA;22182;United 
  States
 item3.URL;TYPE=WORK:https://www.FigsHomes.com
-item3.X-ABLabel:FIG Homes
+item3.X-ABLabel:Fig Homes website
 item4.URL;TYPE=WORK:https://www.AnclaProperty.com
-item4.X-ABLabel:Ancla
+item4.X-ABLabel:Ancla PM website
 item5.URL;TYPE=WORK:https://tysons.samsonproperties.net/agent.php?agentid=1
  133101
-item5.X-ABLabel:Samson Properties
+item5.X-ABLabel:Contact us
 item6.URL:https://www.facebook.com/FIGHomesInvestments
 item6.X-ABLabel:FIG Homes Facebook
 item7.URL:https://www.instagram.com/figs_on_the_move/
