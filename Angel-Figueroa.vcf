@@ -3,12 +3,39 @@ VERSION:3.0
 N:Figueroa;Angel;S.;;Sr.
 FN:Angel S. Figueroa Sr.
 ORG:FIG Homes & Investments
-TITLE:REALTOR®
+TITLE:Real estate sales and residential property management
 TEL;TYPE=CELL,VOICE,PREF:+17034362611
-TEL;TYPE=WORK,VOICE:+17032614506
-EMAIL;TYPE=INTERNET,PREF:Angel@FigsHomes.com
-EMAIL;TYPE=INTERNET,WORK:Info@anclaproperty.com
-ADR;TYPE=WORK:;;8521 Leesburg Pike Suite 300;Tysons Corner;VA;22182;United States
-URL:https://angelfigueroa.samsonproperties.net/
-NOTE:Real estate and ANCLA Property Management share this office. ANCLA line: 703-261-4506.
+item1.TEL;TYPE=WORK,VOICE:+17032614506
+item1.X-ABLabel:Ancla
+EMAIL;TYPE=INTERNET,WORK,PREF:Angel@FigsHomes.com
+item2.EMAIL;TYPE=INTERNET,WORK:Info@anclaproperty.com
+item2.X-ABLabel:Ancla
+ADR;TYPE=WORK:;;8521 Leesburg Pike Suite 300;Tysons Corner;VA;22182;United 
+ States
+item3.URL;TYPE=WORK:https://www.FigsHomes.com
+item3.X-ABLabel:FIG Homes
+item4.URL;TYPE=WORK:https://www.AnclaProperty.com
+item4.X-ABLabel:Ancla
+item5.URL;TYPE=WORK:https://tysons.samsonproperties.net/agent.php?agentid=1
+ 133101
+item5.X-ABLabel:Samson Properties
+item6.URL:https://www.facebook.com/FIGHomesInvestments
+item6.X-ABLabel:FIG Homes Facebook
+item7.URL:https://www.instagram.com/figs_on_the_move/
+item7.X-ABLabel:FIG Homes Instagram
+item8.URL:https://x.com/FigsOnTheMove
+item8.X-ABLabel:FIG Homes X
+item9.URL:https://www.facebook.com/Anclaproperty
+item9.X-ABLabel:Ancla Facebook
+item10.URL:https://www.instagram.com/ancla.propertymanagement/
+item10.X-ABLabel:Ancla Instagram
+NOTE:FIG Homes & Investments (Samson Properties) and Ancla Property Managem
+ ent. Serving Washington DC\, Maryland and Virginia. English and Spanish.\n
+ Angel direct: +1 703-436-2611\nAncla: +1 703-261-4506\nFIG Homes: https://
+ www.FigsHomes.com\nAncla: https://www.AnclaProperty.com\nSamson: https://t
+ ysons.samsonproperties.net/agent.php?agentid=1133101\nFIG Facebook: https:
+ //www.facebook.com/FIGHomesInvestments\nFIG Instagram: https://www.instagr
+ am.com/figs_on_the_move/\nFIG X: https://x.com/FigsOnTheMove\nAncla Facebo
+ ok: https://www.facebook.com/Anclaproperty\nAncla Instagram: https://www.i
+ nstagram.com/ancla.propertymanagement/
 END:VCARD
